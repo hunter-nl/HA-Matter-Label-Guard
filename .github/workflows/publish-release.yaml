@@ -89,7 +89,7 @@ jobs:
 
       - name: Render release notes
         id: release-drafter
-        uses: release-drafter/release-drafter@v7
+        uses: release-drafter/release-drafter@v8
         with:
           config-name: release-drafter.yml
           token: ${{ steps.generate-token.outputs.token }}
